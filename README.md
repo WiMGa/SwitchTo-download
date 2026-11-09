@@ -21,7 +21,7 @@ layout — and learns from your own corrections. Russian, Ukrainian and English.
    On the first start it needs about a minute to prepare its dictionaries.
 
 SwitchTo starts with Windows. Updates arrive by themselves: a new version downloads in the background and is
-installed while you are away from the keyboard (or right away: tray menu → **«Проверить обновление»**, Check for update).
+installed while you are away from the keyboard (or right away: tray menu → **«О программе»**, About — it also shows the version and when it was last updated).
 
 The SwitchTo interface (tray menu and windows) is in Russian; the menu items below are given as they appear, with a translation.
 
@@ -91,7 +91,7 @@ file `THIRDPARTY-LICENSES.md` next to the program. Sounds and icons are SwitchTo
    При первом запуске он около минуты готовит словари.
 
 SwitchTo запускается вместе с Windows. Обновления приходят сами: новая версия скачивается в фоне и ставится,
-когда Вы отошли от компьютера (или сразу — меню трея **«Проверить обновление»**).
+когда Вы отошли от компьютера (или сразу — меню трея **«О программе»**: там же версия и время последнего обновления).
 
 ### Что делает
 
