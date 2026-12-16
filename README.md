@@ -39,7 +39,8 @@ The SwitchTo interface (tray menu and windows) is in Russian; the menu items bel
 ### Keys and tray menu
 
 - **Backspace right after a replacement** — undo it. The text returns exactly as you typed it, and SwitchTo
-  remembers not to do it again.
+  remembers not to do it again. If a word was switched while you were still typing it, Backspace erases a letter
+  as usual: press it **twice** to undo, or **Ctrl+Backspace** to erase the word and return to the previous layout.
 - **Ctrl+Alt+Backspace** — mark a SwitchTo mistake ("it did the wrong thing here"). You can add a few words.
   This is the most useful help you can give us.
 - Tray → **«Почему так?…»** (Why?) — the latest decisions with reasons; you can also check any text there.
@@ -107,7 +108,8 @@ SwitchTo запускается вместе с Windows. Обновления п
 ### Клавиши и меню трея
 
 - **Backspace сразу после замены** — отменить её. Текст вернётся как был набран, и SwitchTo запомнит, что так
-  делать не нужно.
+  делать не нужно. Если слово заменено, пока Вы его набирали, Backspace стирает букву как обычно: отменить —
+  Backspace **дважды**, а **Ctrl+Backspace** сотрёт слово и вернёт прежнюю раскладку.
 - **Ctrl+Alt+Backspace** — отметить ошибку SwitchTo: «тут он сделал не то». Можно дописать пару слов.
   Это самая полезная помощь для нас.
 - Трей → **«Почему так?…»** — последние решения с причинами; там же можно проверить любой текст.
